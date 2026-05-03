@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+.env.local
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Java/Spring Boot
+backend/build/
+backend/.gradle/
+backend/out/
+backend/bin/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS Files
+.DS_Store
+Thumbs.db
